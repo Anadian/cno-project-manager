@@ -801,6 +801,7 @@ OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.`).to('LICENSE');
 - [Contributing](#Contributing)
 - [License](#License)
 # Background
+# Install
 Available on the [npm registry](https://www.npmjs.com/package/${this.project.name}) as \`${this.project.name}\`. Add it to a project using [pnpm](https://pnpm.io/cli/add):
 \`\`\`sh
 pnpm add --save cno-read-by-block
@@ -813,9 +814,6 @@ import { OneFunction } from '${this.project.name}'; // To just export a single f
 \`\`\`
 # API
 See [API.md](API.md) for full API. 
-# Install
-# Usage
-# API
 # Contributing
 Changes are tracked in [CHANGELOG.md](CHANGELOG.md).
 # License
