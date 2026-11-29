@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [0.0.4](https://github.com/Anadian/cno-project-manager/compare/v0.0.3...v0.0.4) (2026-11-29)
+
+
+### Chores
+
+* Updated deps. ([3acb63a](https://github.com/Anadian/cno-project-manager/commit/3acb63adad5f07d05be2ad9df9d7810c6aa60c0b))
+
 ### [0.0.3](https://github.com/Anadian/cno-project-manager/compare/v0.0.2...v0.0.3) (2026-11-29)
 
 
