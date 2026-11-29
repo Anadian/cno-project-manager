@@ -539,12 +539,12 @@ ProjectManager.prototype.processNode = async function( options = {} ){
 			this.packageJSON.object.scripts = {};
 		}
 		this.packageJSON.object.scripts = Object.assign( this.packageJSON.object.scripts, {
-				"test": "node --test ./src/lib.test.js",
+				"test": "node --test ./src/*.test.js",
 				"coverage": "c8 pnpm test",
 				"coverage-report": "c8 report -r=text-lcov > coverage/lcov.txt",
 				"do-ci": "pnpm coverage && pnpm coverage-report",
-				"lint": "eslint ./src/main.js",
-				"generate-docs": "extract-documentation-comments -I src/lib.js -O API.md",
+				"lint": "eslint ./src/*.js",
+				"generate-docs": "extract-documentation-comments -I src/*.js -O API.md",
 				"update-config": "hjson -j ci/github-actions.hjson | json2yaml -o .github/workflows/ci.yml && git change 'chore: Updated GitHub Actions.'",
 				"update-deps": "npm-check-updates -u",
 				"release": "standard-version",
@@ -791,6 +791,9 @@ OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.`).to('LICENSE');
 [![Semantic Versioning 2.0.0](https://img.shields.io/badge/semver-2.0.0-brightgreen?style=flat-square)](https://semver.org/spec/v2.0.0.html)
 [![Conventional Commits](https://img.shields.io/badge/Conventional%20Commits-1.0.0-yellow.svg?style=flat-square)](https://conventionalcommits.org)
 [![License](https://img.shields.io/github/license/${this.git.username}/${this.project.name})](https://github.com/${this.git.username}/${this.project.name}/blob/main/LICENSE)
+[![ci](https://github.com/${this.git.username}/${this.project.name}/actions/workflows/ci.yml/badge.svg)](https://github.com/${this.git.username}/${this.project.name}/actions/workflows/ci.yml)
+[![NPM Version](https://img.shields.io/npm/v/${this.project.name})](https://www.npmjs.com/package/${this.project.name})
+[![Coverage Status](https://coveralls.io/repos/github/${this.git.username}/${this.project.name}/badge.svg?branch=main)](https://coveralls.io/github/${this.git.username}/${this.project.name}?branch=main)
 
 > ${this.project.desc}
 # Table of Contents
@@ -804,7 +807,7 @@ OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.`).to('LICENSE');
 # Install
 Available on the [npm registry](https://www.npmjs.com/package/${this.project.name}) as \`${this.project.name}\`. Add it to a project using [pnpm](https://pnpm.io/cli/add):
 \`\`\`sh
-pnpm add --save cno-read-by-block
+pnpm add --save ${this.project.name}
 \`\`\`
 It can, of course, also be installed by [npm](https://docs.npmjs.com/cli/v8/commands/npm-install) or [yarn](https://yarnpkg.com/getting-started/usage) using the normal methods.
 # Usage
